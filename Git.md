@@ -1,7 +1,6 @@
 # SVN-like revision number 
 
-In SVN the "Revision Number" could tell the order of commit.
-In GIT, `git describe`could also tell the order of commit.
+In SVN the "Revision Number" could tell the order of commit. In GIT, we have `git describe`.
 ```
 git describe [<SHA>]
 ```
