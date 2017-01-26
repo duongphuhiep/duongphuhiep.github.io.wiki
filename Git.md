@@ -1,3 +1,11 @@
+# Course Git
+
+https://classroom.udacity.com/courses/ud775
+
+Setup working space
+
+https://classroom.udacity.com/courses/ud775/lessons/2980038599/concepts/33331589510923
+
 # SVN-like revision number 
 
 In SVN the "Revision Number" could tell the order of commit. In GIT, we have `git describe`.
