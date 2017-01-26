@@ -37,7 +37,7 @@ the `<SHA>` might coming from 2 different branches
 [Source](http://stackoverflow.com/questions/2221658/whats-the-difference-between-head-and-head-in-git)
 * HEAD^1, HEAD^2: select parent 1 or 2
 * HEAD~3: select the precedent 3rd commits (ancestor)
-* Not just HEAD, it work also work with other `<commit-sha>` (fc7bb30~2^1)
+* Not just HEAD, it also works with other `<commit-sha>` (eg: `fc7bb30~2^1`)
 
 ```
 G   H   I   J
