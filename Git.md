@@ -28,3 +28,10 @@ H = D^2  = B^^2    = A^^^2  = A~2^2
 I = F^   = B^3^    = A^^3^
 J = F^2  = B^3^2   = A^^3^2
 ```
+
+# Compare anything
+```
+git difftool fc7bb30..3def1e1 -- animal/index.html
+git diff mybranch..master -- myfile.cs
+```
+the <SHA> might coming from 2 different branches
