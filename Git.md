@@ -30,7 +30,7 @@ git log --oneline --reverse | head
 git difftool fc7bb30..3def1e1 -- animal/index.html
 git diff mybranch..master -- myfile.cs
 ```
-the <SHA> might coming from 2 different branches
+the `<SHA>` might coming from 2 different branches
 
 # Understand HEAD~1 and HEAD^
 
