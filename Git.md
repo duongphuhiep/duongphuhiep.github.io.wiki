@@ -1,3 +1,30 @@
+# SVN-like revision number 
+
+In SVN the "Revision Number" could tell the order of commit.
+In GIT, `git describe`could also tell the order of commit.
+```
+git describe [<SHA>]
+```
+It will count the number of commit from the last annotated tag. Example `v0.0.0-114-gbcb5fb2`
+- it is the 114th commit since the tag v0.0.0
+- the <SHA> is still need, because we might have many 114th commit from other branches
+
+You will have to create an annotation 'v0.0.0' to 'initial commit'
+```
+git tag -a 'v0.0.0' -m 'genesis' <SHA of the first commit>
+```
+To find the `<SHA of the first commit>`:
+```
+git log --oneline --reverse | head
+```
+
+# Compare anything
+```
+git difftool fc7bb30..3def1e1 -- animal/index.html
+git diff mybranch..master -- myfile.cs
+```
+the <SHA> might coming from 2 different branches
+
 # Understand HEAD~1 and HEAD^
 
 [Source](http://stackoverflow.com/questions/2221658/whats-the-difference-between-head-and-head-in-git)
@@ -29,9 +56,3 @@ I = F^   = B^3^    = A^^3^
 J = F^2  = B^3^2   = A^^3^2
 ```
 
-# Compare anything
-```
-git difftool fc7bb30..3def1e1 -- animal/index.html
-git diff mybranch..master -- myfile.cs
-```
-the <SHA> might coming from 2 different branches
