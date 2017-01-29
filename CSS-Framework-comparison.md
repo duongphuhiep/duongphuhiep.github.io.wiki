@@ -5,7 +5,7 @@ Some frameworks allow partial download (you only download the modules you need).
 | standard choice |	size (kb) |	notes
 |-----------------|---------------|----------------------
 | [mui](https://www.muicss.com/) 0.9.9-rc2 |	54.4 |	css + javascript
-| [bulma](http://bulma.io/) + [font-awsome](http://fontawesome.io/) |	85.3 + 28.4 = 113.7 |	pure css, no javascript
+| [bulma](http://bulma.io/) 0.3.1 + [font-awsome](http://fontawesome.io/) 4.6.3 |	85.3 + 28.4 = 113.7 |	pure css, no javascript
 | [bootstrap](http://getbootstrap.com/) 3.3.7 |	154.5 |	css + javascript
 | [materializecss](http://materializecss.com/) 0.98 |	258.3 |	css + javascript
 
