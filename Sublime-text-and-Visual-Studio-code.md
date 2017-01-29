@@ -31,9 +31,9 @@ Read the documentation to know the details, basically you will have to
 - Go to other PC give the `gist_id` to the extension and tell it to download the settings. 
 - You can have several settings store on several `gist` (eg: 1 setting for PHP, 1 setting for Golang..)
 - You can check the `gist` content by combining the `gist_id` with your `gist.github.com` URL. Eg:
-```
+  ```
 https://gist.github.com/duongphuhiep/cf0c570670548704d39b04ef50fabb32
-```
+  ```
 
 Here is my configuration
 
