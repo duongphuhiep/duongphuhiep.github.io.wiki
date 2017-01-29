@@ -37,8 +37,7 @@ https://gist.github.com/duongphuhiep/cf0c570670548704d39b04ef50fabb32
 
 Here is my configuration
 
-[ST]
-`SyncSettings.sublime-settings`:
+[ST] - `SyncSettings.sublime-settings`:
 ```
 {
     "access_token": "my secret",
@@ -46,8 +45,7 @@ Here is my configuration
 }
 ```
 
-[VC]
-in `syncSetting.json`:
+[VC] - `syncSetting.json`:
 ```
 {
     "Token":"my secret",
