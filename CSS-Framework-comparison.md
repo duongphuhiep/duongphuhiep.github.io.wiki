@@ -1,5 +1,5 @@
 
-Some framework allow partial download (you only download the module you are using). Here, I count only the css + javascript of the framework that most user will likely use out of the box.
+Some frameworks allow partial download (you only download the modules you need). Here, I count only the css + javascript of the framework that most users will likely use out of the box.
 
 
 | standard choice |	size (kb) |	notes
