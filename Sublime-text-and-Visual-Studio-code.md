@@ -57,9 +57,9 @@ Step 3) I used the [FiraCode font](https://github.com/tonsky/FiraCode) which is 
 
 My other `gist_id`:
 
-- Sublime / Steroid (Ubuntu): cf0c570670548704d39b04ef50fabb32
-- Sublime / LemonWay (Windows): fbebcdbd4a7a087ef5869d8c1ae11231
-- Code / Steroid (Ubuntu): ceb2a944d78ed9ea2a0887196c1be3fc
+- Sublime / Steroid (Ubuntu): `cf0c570670548704d39b04ef50fabb32`
+- Sublime / LemonWay (Windows): `fbebcdbd4a7a087ef5869d8c1ae11231`
+- Code / Steroid (Ubuntu): `ceb2a944d78ed9ea2a0887196c1be3fc`
 
 
 [Sublime Text]: https://www.sublimetext.com/3
