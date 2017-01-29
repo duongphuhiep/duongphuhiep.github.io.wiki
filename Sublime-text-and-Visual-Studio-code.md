@@ -27,11 +27,13 @@ Step 2)
 * for [VC]: install [code-settings-sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync) package then
 
 Read the documentation to know the details, basically you will have to
-- Upload your setting the first time, so that it will create a new `gist` and give you the `gist_id`
-- Go to other PC and download the setting using the same `gist_id`
+- Upload your setting the first time, so that it will create a new `gist` and give you the `gist_id`.
+- Go to other PC give the `gist_id` to the extension and tell it to download the settings. 
 - You can have several settings store on several `gist` (eg: 1 setting for PHP, 1 setting for Golang..)
 - You can check the `gist` content by combining the `gist_id` with your `gist.github.com` URL. Eg:
+```
 https://gist.github.com/duongphuhiep/cf0c570670548704d39b04ef50fabb32
+```
 
 Here is my configuration
 
