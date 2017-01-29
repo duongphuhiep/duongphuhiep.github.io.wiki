@@ -11,4 +11,4 @@ Some frameworks allow partial download (you only download the modules you need).
 
 ![Size comparison](https://cloud.githubusercontent.com/assets/1638594/22404471/ddbf5274-e631-11e6-8949-dfe349858e0c.png)
 
-Note: [bulma](http://bulma.io/) weight only 85.3K. Users will likely use it with [font-awsome](http://fontawesome.io/) as suggest on the homepage.
+Note: [bulma](http://bulma.io/) weight only 85.3K. Users will likely use it with [font-awsome](http://fontawesome.io/) as suggest on the [Documentation](http://bulma.io/documentation/overview/start/).
