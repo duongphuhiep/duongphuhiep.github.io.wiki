@@ -2,7 +2,7 @@
 Some frameworks allow partial download (you only download the modules you need). Here, I count only the css + javascript of the framework that most users will likely use out of the box.
 
 
-| standard choice |	size (kb) |	notes
+| framework |	size (kb) |	notes
 |-----------------|---------------|----------------------
 | [mui](https://www.muicss.com/) 0.9.9-rc2 |	54.4 |	css + javascript
 | [bulma](http://bulma.io/) 0.3.1 + [font-awsome](http://fontawesome.io/) 4.6.3 |	85.3 + 28.4 = 113.7 |	pure css, no javascript
