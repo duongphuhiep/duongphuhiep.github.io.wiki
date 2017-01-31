@@ -63,3 +63,27 @@ I = F^   = B^3^    = A^^3^
 J = F^2  = B^3^2   = A^^3^2
 ```
 
+# Git Alias
+
+Here is my [~/.gitconfig](https://gist.github.com/duongphuhiep/0801616d8c87bb71c535e8fbcd71e263)
+
+## Use default graphic tools
+* `git gui` to build commit
+* `gitk --all` to see history and all branches 
+* `git difftool` to compare
+
+## Mix with [TortoiseGit command line](https://tortoisegit.org/docs/tortoisegit/tgit-automation.html)
+Shorten the command line
+```
+doskey subl='TortoiseGitProc.exe /command:'$*
+```
+Show history
+```
+tt log
+tt log /path:Foo\Bar.js
+```
+Switch branches
+```
+tt switch
+```
+
