@@ -12,6 +12,6 @@ The following [configuration of ConEnum](https://gist.github.com/duongphuhiep/ee
 to profit some linux shell commands `ls`, `rm`, `mkdir`..
 
 * Add to the User environment available:
- * H = %USERPROFILE%
+ * `H = %USERPROFILE%`
 
 so that you can denote your Home folder with `%H%` (just as the `~` in Linux)
