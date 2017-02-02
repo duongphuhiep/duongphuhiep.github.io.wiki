@@ -73,9 +73,12 @@ Here is my [~/.gitconfig](https://gist.github.com/duongphuhiep/0801616d8c87bb71c
 * `git difftool` to compare
 
 ## Mix with [TortoiseGit command line](https://tortoisegit.org/docs/tortoisegit/tgit-automation.html)
+
+[Tips for Windows Users]()
+
 Shorten the command line
 ```
-doskey subl='TortoiseGitProc.exe /command:'$*
+doskey tt='TortoiseGitProc.exe /command:'$*
 ```
 Show history
 ```
@@ -86,4 +89,5 @@ Switch branches
 ```
 tt switch
 ```
+
 
