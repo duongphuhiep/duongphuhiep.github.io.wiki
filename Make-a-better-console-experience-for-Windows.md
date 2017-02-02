@@ -6,12 +6,12 @@ The following [configuration of ConEnum](https://gist.github.com/duongphuhiep/ee
 
 # Other tips
 
-* Add to the `Path` System environment available:
+* Add to the `Path` System environment variable:
   * `C:\Program Files\Git\bin`
   * `C:\Program Files\Git\usr\bin`
 to profit some linux shell commands `ls`, `rm`, `mkdir`..
 
-* Add to the User environment available:
+* Add to the User environment variable:
  * `H = %USERPROFILE%`
 
 so that you can denote your Home folder with `%H%` (just as the `~` in Linux)
