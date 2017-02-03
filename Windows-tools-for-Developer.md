@@ -14,3 +14,11 @@ so that you can use some linux shell commands `ls`, `rm`, `mkdir`..
 * Add to the User environment variable:
  * `H = %USERPROFILE%`
 so that you can denote your Home folder with `%H%` (just as the `~` in Linux)
+
+# Multi-clipboard
+
+A developer often need to
+- copy several things with `Ctrl+C`
+- then `Ctrl+Shift+V` to choose what will be pasted
+
+There is several solution, I used: http://bluemars.org/clipx/
