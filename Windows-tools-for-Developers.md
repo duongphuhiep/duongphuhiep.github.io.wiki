@@ -23,4 +23,4 @@ A developer often need to
 - copy several things with `Ctrl+C`
 - then `Ctrl+Shift+V` to choose what will be pasted
 
-There is several solution, I used: http://bluemars.org/clipx/
+There is several solution, I use: http://bluemars.org/clipx/
