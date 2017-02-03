@@ -4,14 +4,13 @@ The following [configuration of ConEnum](https://gist.github.com/duongphuhiep/ee
 * Tortoise Git (`tt`)
 * Notepad++ (`np`)
 
-# Other tips
+# `PATH` environement
 
-* Add to the `Path` System environment variable:
+* Add the following location to the `Path` System environment variable:
   * `C:\Program Files\Git\bin`
   * `C:\Program Files\Git\usr\bin`
-to profit some linux shell commands `ls`, `rm`, `mkdir`..
+so that you can use some linux shell commands `ls`, `rm`, `mkdir`..
 
 * Add to the User environment variable:
  * `H = %USERPROFILE%`
-
 so that you can denote your Home folder with `%H%` (just as the `~` in Linux)
