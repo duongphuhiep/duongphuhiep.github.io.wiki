@@ -1,3 +1,4 @@
+[Original source](https://docs.google.com/spreadsheets/d/1MGjqV_G7_N8tQgD5GKjqchQ0TvsmotyPSqdZdoE6LSU/edit#gid=0)
 
 Some frameworks allow partial download (you only download the modules you need). Here, I count only the css + javascript of the framework that most users will likely use out of the box.
 
