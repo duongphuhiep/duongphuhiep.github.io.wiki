@@ -9,10 +9,12 @@ The following [configuration of ConEnum](https://gist.github.com/duongphuhiep/ee
 * Add the following location to the `Path` System environment variable:
   * `C:\Program Files\Git\bin`
   * `C:\Program Files\Git\usr\bin`
+
 so that you can use some linux shell commands `ls`, `rm`, `mkdir`..
 
 * Add to the User environment variable:
  * `H = %USERPROFILE%`
+
 so that you can denote your Home folder with `%H%` (just as the `~` in Linux)
 
 # Multi-clipboard
