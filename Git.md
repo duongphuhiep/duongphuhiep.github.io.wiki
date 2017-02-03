@@ -74,7 +74,7 @@ Here is my [~/.gitconfig](https://gist.github.com/duongphuhiep/0801616d8c87bb71c
 
 ## Mix with [TortoiseGit command line](https://tortoisegit.org/docs/tortoisegit/tgit-automation.html)
 
-[Tips for Windows Users](https://github.com/duongphuhiep/duongphuhiep.github.io/wiki/Make-a-better-console-experience-for-Windows)
+[Tips for Windows Users](https://github.com/duongphuhiep/duongphuhiep.github.io/wiki/Windows-tools-for-Developers)
 
 Shorten the command line
 ```
