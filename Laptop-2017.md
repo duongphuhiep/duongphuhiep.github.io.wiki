@@ -13,3 +13,5 @@ Time to buy new laptop
 * +touch +flip
 * -keyboard
 
+# [HP EliteBook Folio](http://store.hp.com/FranceStore/Merch/Product.aspx?id=V1C40EA&opt=ABF&sel=NTB)
+
