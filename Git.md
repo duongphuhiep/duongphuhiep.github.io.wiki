@@ -14,7 +14,7 @@ git describe [<SHA>]
 ```
 It will count the number of commit from the last annotated tag. Example `v0.0.0-114-gbcb5fb2`
 - it is the 114th commit since the tag v0.0.0
-- the `<SHA>` is still need, because we might have many 114th commit from other branches
+- the `bcb5fb2`(`SHA`) is still need, because we might have many 114th commit from other branches
 
 You will have to create an annotation 'v0.0.0' to 'initial commit'
 ```
