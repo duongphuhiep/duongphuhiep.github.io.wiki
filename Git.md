@@ -14,9 +14,11 @@ git describe [<SHA>]
 ```
 It will count the number of commit from the last annotated tag. Example `v0.0.0-114-gbcb5fb2`
 - it is the 114th commit since the tag v0.0.0
-- the `bcb5fb2`(`SHA`) is still need, because we might have many 114th commit from other branches
+- the `bcb5fb2` (`SHA`) is still need, because we might have many 114th commit from other branches
 
-You will have to create an annotation 'v0.0.0' to 'initial commit'
+if you don't have any tag, `git describe` will return `fatal: No names found, cannot describe anything.`
+
+You will have to create a tag somewhere, for example 'v0.0.0' for the 'initial commit'
 ```
 git tag -a 'v0.0.0' -m 'genesis' <SHA of the first commit>
 ```
