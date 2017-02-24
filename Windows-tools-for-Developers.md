@@ -3,6 +3,7 @@
 The following [configuration of ConEnum](https://gist.github.com/duongphuhiep/ee7b82bc7064db49f4947374598af031) setup `alias` (or `doskey`) for 
 * Tortoise Git (`tt`)
 * Notepad++ (`np`)
+* Visual Studio (`vs`)
 
 # `PATH` environement
 
