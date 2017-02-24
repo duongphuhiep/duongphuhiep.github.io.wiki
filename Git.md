@@ -26,6 +26,11 @@ To find the `<SHA of the first commit>`:
 ```
 git log --oneline --reverse | head
 ```
+## Commit info
+when you see a 'v0.0.0-114-g**bcb5fb2**' and asking what is the commit **`bcb5fb2`**
+```
+git show bcb5fb2
+```
 
 # Compare anything
 ```
