@@ -1,3 +1,30 @@
+# Selection (`V`) and moving around
+
+No need to remember (usual key strokes)
+
+| Go to         | Command                        | Key       |
+|---------------|--------------------------------|-----------|
+| Begin of File | **gg** or **1G**               | Ctrl+Home |
+| End of File   | **G**                          | Ctrl+End  |
+| Begin of Line | **^** (no-whitespace) or **0** | Home      |
+| End of Line   | **$**                          | End       |
+
+
+Fast move
+
+| Go to         | Command                        | Key       |
+|---------------|--------------------------------|-----------|
+| Word          | **w**, **b**                   |
+| Word (until next whitespace) | **W** / **B** | Ctrl+Left/Right
+| Block (until nex blank line) | **{** / **}**
+| Undo Move (jump to previous) | **``**
+| Goto Line | n**G** |
+
+| Show         | Command                        | Alternative      | comment |
+|---------------|--------------------------------|--------------|-----|
+| Line Number | **:set invnumber** | `:set number` / `:set nonumber` /
+| Relative Number | **:set invrelativenumber** | `:set relativenumber` / `:set norelativenumber`| delete 8 line: `8dd`  |
+
 # Make vim use the system clipboard
 
 1. check if vim support for clipboard system
