@@ -23,7 +23,7 @@ Fast move
 | Show         | Command                        | Alternative      | comment |
 |---------------|--------------------------------|--------------|-----|
 | Line Number | **:set invnumber** | `:set number` / `:set nonumber` /
-| Relative Number | **:set invrelativenumber** | `:set relativenumber` / `:set norelativenumber`| delete 8 line: `8dd`  |
+| Relative Number | **:set invrelativenumber** | <div> `:set relativenumber` </div> `:set norelativenumber`| delete 8 lines: `8dd`  |
 
 # Make vim use the system clipboard
 
