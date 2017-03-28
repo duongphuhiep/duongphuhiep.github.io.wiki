@@ -1,3 +1,5 @@
+[Merge branch, resolve conflicts](https://github.com/duongphuhiep/duongphuhiep.github.io/wiki/Git/_edit)
+
 # Course Git
 
 https://classroom.udacity.com/courses/ud775
