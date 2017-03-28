@@ -1,4 +1,6 @@
-[Merge branch, resolve conflicts](https://github.com/duongphuhiep/duongphuhiep.github.io/wiki/Git/_edit)
+# Merge branch, resolve conflicts
+
+https://codepen.io/duongphuhiep/post/git-merge-conflicts
 
 # Course Git
 
