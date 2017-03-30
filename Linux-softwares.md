@@ -1,6 +1,6 @@
-#Video Player [mpv](https://mpv.io/)
+# Video Player [mpv](https://mpv.io/)
 
-##Key bindings
+## Key bindings
 
 [Default shortkey](https://raw.githubusercontent.com/mpv-player/mpv/master/etc/input.conf)
 
@@ -27,7 +27,7 @@ R cycle-values video-aspect "16:9" "4:3" "2.35:1" "-1"
 + add brightness 1
 ```
 
-#Video editing
+# Video editing
 
 https://kdenlive.org/download/
 
