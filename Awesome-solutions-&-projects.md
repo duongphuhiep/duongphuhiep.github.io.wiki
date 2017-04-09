@@ -1,8 +1,8 @@
 # Log Watcher (linux)
 
-http://lnav.org/
+* http://lnav.org/
 
 # Distributed Messaging
 
-http://nsq.io/
-http://zeromq.org/
+* http://nsq.io/
+* http://zeromq.org/
