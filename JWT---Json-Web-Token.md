@@ -1,4 +1,5 @@
-Must to be https
+Must to use with https
+
 https://medium.com/vandium-software/5-easy-steps-to-understanding-json-web-tokens-jwt-1164c0adfcec
 
 - **Authentication Server** (Google / Facebook) use the private key to sign the PAYLOAD_CLAIMS
@@ -35,3 +36,8 @@ openssl rsa -in jwtRS256.key -pubout -outform PEM -out jwtRS256.key.pub
 cat jwtRS256.key
 cat jwtRS256.key.pub
 ```
+
+
+# See a bigger picture
+
+https://identityserver4.readthedocs.io/en/release/intro/big_picture.html
