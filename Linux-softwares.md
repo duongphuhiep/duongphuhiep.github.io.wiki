@@ -26,3 +26,10 @@ byzanz-record -c -x 335 -y 273 -w 1508 -h 727 -d 15 --delay=5 demo.gif
 * `-c`: cursor
 * `-d`: duration
 
+# Screen capture
+
+[flameshot](https://github.com/lupoDharkael/flameshot)
+```sh
+flameshot gui
+```
+
