@@ -16,3 +16,15 @@ Activate the `php_soap` extension so that you can run PHP scripts which used `So
 ```
 extension=php_soap.dll
 ```
+
+# You don't need to run UWAMP
+
+Now, you should be able to run any PHP scripts locally:
+```
+php Something.php
+```
+
+You would also be able to run a http server locally:
+```
+php -S localhost:8000
+```
