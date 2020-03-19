@@ -1,10 +1,10 @@
 I tried many (free) log watcher tools for Windows, and IMO, [glogg] is a good one.
 
-There is no "portable version" but from my experience you can just copy/paste the installed folder anywhere on any Windows machine it will work.
+[There is no "portable version"](https://github.com/nickbnf/glogg/issues/19) but from my experience you can just copy/paste the installed folder anywhere on any Windows machine it will work.
 
 # Add colors to [glogg]
 
-Out of the box no color is highlighted in the log file. You will have to add the colors filters one by one in the menu **Tools > Filters**.
+Out of the box, no color is highlighted in the log file. You will have to add the colors filters one by one in the menu **Tools > Filters**.
 
 But here is a quick way to add all the filters at once:
 
