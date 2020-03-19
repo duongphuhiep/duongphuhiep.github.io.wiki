@@ -1,12 +1,14 @@
-I tried many (free) log watcher tools for Windows, and I think [glogg](https://glogg.bonnefon.org/) is a good one.
+I tried many (free) log watcher tools for Windows, and IMO, [glogg] is a good one.
 
-# Add color filter
+There is no "portable version" but from my experience you can just copy/paste the installed folder anywhere on any Windows machine it will work.
 
-You can add the filter one by one in the menu **Tools > Filters**
+# Add colors to [glogg]
 
-But here is a quick way to add all the filter
+Out of the box no color is highlighted in the log file. You will have to add the colors filters one by one in the menu **Tools > Filters**.
 
-* Step 1 (Important): Close all the running **glogg** instances.
+But here is a quick way to add all the filters at once:
+
+* Step 1 (Important): Close all the running **[glogg]** instances.
 * Step 2: Modify the file `C:\Users\your_login_windows\AppData\Roaming\glogg\glogg.ini`
 
 Add / modify the following part
@@ -50,3 +52,5 @@ These filters add colors for matching lines in the log file
 2020-03-19 08:00:37,958 WARN - ..
 2020-03-19 08:00:37,958 INFO - ..
 ```
+
+[glogg]: https://glogg.bonnefon.org/
