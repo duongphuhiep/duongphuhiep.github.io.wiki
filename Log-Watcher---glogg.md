@@ -15,7 +15,7 @@ Add / modify the following part
 ```
 [FilterSet]
 version=1
-filters\size=7
+filters\size=13
 filters\1\regexp="\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3} FATAL"
 filters\1\ignore_case=false
 filters\1\fore_colour=red
@@ -40,10 +40,34 @@ filters\6\regexp="\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3} TRACE"
 filters\6\ignore_case=false
 filters\6\fore_colour=dimgrey
 filters\6\back_colour=white
-filters\7\regexp=.*
+filters\7\regexp="FATAL \\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}"
 filters\7\ignore_case=false
-filters\7\fore_colour=lightseagreen
+filters\7\fore_colour=red
 filters\7\back_colour=white
+filters\8\regexp="ERROR \\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}"
+filters\8\ignore_case=false
+filters\8\fore_colour=white
+filters\8\back_colour=red
+filters\9\regexp="WARN \\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}"
+filters\9\ignore_case=false
+filters\9\fore_colour=black
+filters\9\back_colour=yellow
+filters\10\regexp="INFO \\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}"
+filters\10\ignore_case=false
+filters\10\fore_colour=blue
+filters\10\back_colour=white
+filters\11\regexp="DEBUG \\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}"
+filters\11\ignore_case=false
+filters\11\fore_colour=dimgrey
+filters\11\back_colour=white
+filters\12\regexp="TRACE \\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}"
+filters\12\ignore_case=false
+filters\12\fore_colour=dimgrey
+filters\12\back_colour=white
+filters\13\regexp=.*
+filters\13\ignore_case=false
+filters\13\fore_colour=lightseagreen
+filters\13\back_colour=white
 ```
 
 These filters add colors for matching lines in the log file
