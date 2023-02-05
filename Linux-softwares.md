@@ -33,3 +33,31 @@ byzanz-record -c -x 335 -y 273 -w 1508 -h 727 -d 15 --delay=5 demo.gif
 flameshot gui
 ```
 
+# [Terminator - Linux Terminal](https://github.com/gnome-terminator/terminator/blob/master/INSTALL.md)
+
+https://www.tecmint.com/terminator-a-linux-terminal-emulator-to-manage-multiple-terminal-windows/
+
+* Split Horizontally – Ctrl+Shift+O
+* Split Vertically – Ctrl+Shift+E
+* Move panel splitter: Ctrl+Shift + Arrow_key
+* Search for a Keyword – Ctrl+Shift+f
+* Move to other Terminal – Alt+ArrowKey or Ctrl+Shift+N or Ctrl+Tab
+* Close the Current Terminal (exit) – Ctrl+Shift+w
+* Reset Terminal and Clear Window – Ctrl+Shift+G
+
+other familiar shortcuts:
+* Copy a text to clipboard – Ctrl+Shift+c
+* Paste a text from Clipboard – Ctrl+Shift+v
+* Close the Current Terminal – Ctrl+Shift+w
+* Quit the Terminator – Ctrl+Shift+q
+* Toggle Between Terminals – Ctrl+Shift+x
+* Open New Tab – Ctrl+Shift+t
+* Move to Next Tab – Ctrl+page_Down
+* Move to Previous Tab – Ctrl+Page_up
+* Increase Font size – Ctrl+(+)
+* Decrease Font Size – Ctrl+(­)
+* Reset Font Size to Original – Ctrl+0
+* Toggle Full-Screen Mode – F11
+* Reset Terminal – Ctrl+Shift+R
+* Remove all the terminal grouping – Super+Shift+t
+* Group all Terminal into one – Super+g
