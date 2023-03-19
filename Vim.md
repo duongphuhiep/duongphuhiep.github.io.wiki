@@ -19,7 +19,11 @@
 | Undo Move (jump to previous) | **``**
 | Goto Line | n**G** |
 
-### Line numbers
+## Delete all
+
+`:%d`
+
+## Line numbers
 
 | Show         | Command                        | Alternative      | comment |
 |---------------|--------------------------------|--------------|-----|
