@@ -29,9 +29,17 @@ byzanz-record -c -x 335 -y 273 -w 1508 -h 727 -d 15 --delay=5 demo.gif
 # Screen capture
 
 [ksnip](https://github.com/ksnip/ksnip)
-```
+
+```sh
 flatpak run org.ksnip.ksnip -s
 ```
+or
+```sh
+/usr/bin/flatpak run --branch=stable --arch=x86_64 --command=ksnip org.ksnip.ksnip -s
+```
+
+* `-s` means capture an area
+* `-d 1` means delay 1 sec
 
 # [Terminator - Linux Terminal](https://github.com/gnome-terminator/terminator/blob/master/INSTALL.md)
 
