@@ -28,9 +28,9 @@ byzanz-record -c -x 335 -y 273 -w 1508 -h 727 -d 15 --delay=5 demo.gif
 
 # Screen capture
 
-[flameshot](https://github.com/lupoDharkael/flameshot)
-```sh
-flameshot gui
+[ksnip](https://github.com/ksnip/ksnip)
+```
+flatpak run org.ksnip.ksnip -s
 ```
 
 # [Terminator - Linux Terminal](https://github.com/gnome-terminator/terminator/blob/master/INSTALL.md)
