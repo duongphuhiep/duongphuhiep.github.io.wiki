@@ -1,6 +1,6 @@
 ```mermaid
 flowchart
-App["Applications<br>(card-service...)"]
+App["Applications"]
 OpenTelemetryCollector["OpenTelemetry<br>Collectors<br>(multiple instances)"]
 LogsDb["Logs Database<br>(ElasticSearch,<br>ClickHouse,<br>VictoriaLogs<br>...)"]
 TraceDb["Traces Database<br>(ElasticSearch,<br>ClickHouse,<br>VictoriaMetrics<br>...)"]
