@@ -1,1 +1,1 @@
-https://github.com/duongphuhiep/blog1/wiki/useful-git-command
+<https://github.com/duongphuhiep/blog1/wiki/Git>
